@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=f183ebba356bcffef5c0d454c19ae51945f10f9da538314857c0282e28553781 -->
+<!-- phil-dev source-sha256=0f7cad105ca1ed53802ab71e4e4f3de39516f33d1bebb9392ddbeee1bec47d36 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/event-weather` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.1-alpha - 2026-12-18
+
+### Modifié
+
+- Accepte `phil/url` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.1.6 et 0.2.
+- Accepte `phil/geo` 0.2, la version mineure qu'ouvre sa branche principale, ainsi que 0.1.2.
 
 ## 0.2.0-alpha - 2026-12-15
 

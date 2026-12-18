@@ -18,17 +18,17 @@
         "ext-libxml": "*",
         "ext-mbstring": "*",
         "phil/almanac": "^0.2@dev",
-        "phil/geo": "^0.1.2@dev",
-        "phil/url": "^0.1.6@dev || ^0.2@dev",
+        "phil/geo": "^0.1.2@dev || ^0.2@dev",
+        "phil/url": "^0.1.6@dev || ^0.2@dev || ^0.3@dev",
         "psr/clock": "^1.0",
         "psr/log": "^3.0",
         "symfony/http-client-contracts": "^3.8"
     },
     "require-dev": {
         "phpunit/phpunit": "^13.4",
-        "symfony/cache": "^8.2",
+        "symfony/cache": "^8.2.2",
         "symfony/clock": "^8.2",
-        "symfony/http-client": "^8.2"
+        "symfony/http-client": "^8.2.2"
     },
     "suggest": {
         "symfony/http-client": "Its CachingHttpClient keeps the providers' answers until they expire and revalidates them with If-Modified-Since"
@@ -47,7 +47,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.1.x-dev"
+            "dev-main": "0.2.x-dev"
         }
     }
 }
